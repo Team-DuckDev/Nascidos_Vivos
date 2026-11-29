@@ -1,3 +1,4 @@
-echo data/raw/*.sql >> .gitignore
-echo data/raw/*.dbc >> .gitignore
-echo *.zip >> .gitignore
+data/raw/*.sql
+data/raw/*.dbc
+*.zip
+.venv/
